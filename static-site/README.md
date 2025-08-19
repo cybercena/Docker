@@ -4,7 +4,7 @@
 
 2. Go to directory using : ``cd static-site``
 
-3. Build image using docker : ``docker build -t <imagename> ``
+3. Build image using docker : ``docker build -t <imagename> .``
 ![alt text](/assets/docker1-1.png)
 
 4. Check if the images was build or not by using : ``docker images`` , if you see the name of image that means it is ready to run .
