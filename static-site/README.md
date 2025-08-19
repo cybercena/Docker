@@ -1,3 +1,4 @@
+## hosting Static site using docker
 1. Download the source code using:
  ``git clone https://github.com/cybercena/Docker.git``
 
